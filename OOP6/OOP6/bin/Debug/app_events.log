@@ -1,0 +1,8 @@
+=== Event Log Started at 2026-05-28 11:59:02 ===
+[2026-05-28 11:59:02] [PluginLoaded] Плагин загружен: Checksum Validator (Адаптированный)
+[2026-05-28 11:59:02] [PluginLoaded] Загружено плагинов: 0 фигур, 2 обработчиков
+[2026-05-28 11:59:12] [ProcessorChanged] Процессор изменен: Checksum Validator (Адаптированный)
+[2026-05-28 13:04:54] [ProcessorChanged] Процессор изменен: Checksum Validator (Адаптированный)
+[2026-05-28 13:04:59] [ShapeAdded] Добавлена фигура: Line
+[2026-05-28 13:05:00] [ShapeAdded] Добавлена фигура: Line
+[2026-05-28 13:05:05] [FileSaved] Файл сохранен: shapes_20260528_130503.chk

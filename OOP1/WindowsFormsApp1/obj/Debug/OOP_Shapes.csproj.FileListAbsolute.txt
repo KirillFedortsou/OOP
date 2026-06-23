@@ -1,0 +1,10 @@
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe.config
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.exe
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\bin\Debug\WindowsFormsApp1.pdb
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\obj\Debug\OOP_Shapes.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\obj\Debug\OOP_Shapes.MainForm.resources
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.Properties.Resources.resources
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\obj\Debug\OOP_Shapes.csproj.GenerateResource.cache
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\obj\Debug\OOP_Shapes.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.exe
+C:\Users\Asus\source\repos\OOP1\WindowsFormsApp1\obj\Debug\WindowsFormsApp1.pdb

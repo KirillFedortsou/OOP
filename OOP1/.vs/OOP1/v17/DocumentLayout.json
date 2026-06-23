@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\OOP1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|c:\\users\\asus\\source\\repos\\oop1\\windowsformsapp1\\shapelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\shapelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\shapes\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\shapes\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\shapes\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\shapes\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\shapes\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\shapes\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\shapes\\rectangleshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\shapes\\rectangleshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\shapes\\line.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\shapes\\line.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\shapes\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\shapes\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\shapes\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\shapes\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|C:\\Users\\Asus\\source\\repos\\OOP1\\windowsformsapp1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C993BB47-02F4-4E0E-A84C-7C82439268EF}|WindowsFormsApp1\\OOP_Shapes.csproj|solutionrelative:windowsformsapp1\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\MainForm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\MainForm.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\MainForm.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAkwEkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T22:37:02.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T22:30:36.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RectangleShape.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\RectangleShape.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Shapes\\RectangleShape.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\RectangleShape.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Shapes\\RectangleShape.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T10:06:18.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShapeList.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\ShapeList.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\ShapeList.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\ShapeList.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\ShapeList.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAYwCAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T04:31:27.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Ellipse.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Ellipse.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Shapes\\Ellipse.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Ellipse.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Shapes\\Ellipse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T21:29:53.129Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Shape.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Shapes\\Shape.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Shape.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Shapes\\Shape.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAA8wCIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T10:48:24.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Square.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Square.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Shapes\\Square.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Square.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Shapes\\Square.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T10:50:39.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Line.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Line.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Shapes\\Line.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Line.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Shapes\\Line.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T11:21:45.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Circle.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Shapes\\Circle.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Circle.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Shapes\\Circle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T21:29:40.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Triangle.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\Shapes\\Triangle.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\Shapes\\Triangle.cs",
+              "RelativeToolTip": "WindowsFormsApp1\\Shapes\\Triangle.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAYwCAAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T10:53:57.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\MainForm.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp1\\MainForm.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP1\\WindowsFormsApp1\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "WindowsFormsApp1\\MainForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T22:36:58.44Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

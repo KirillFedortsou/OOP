@@ -1,0 +1,477 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\OOP6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\adapters\\checksumpluginadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\adapters\\checksumpluginadapter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\patterns\\configurationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\patterns\\configurationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\patterns\\eventnotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\patterns\\eventnotifier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\plugincore\\dataprocessorpluginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\plugincore\\dataprocessorpluginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\plugincore\\pluginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\plugincore\\pluginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\plugincore\\ishapeplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\plugincore\\ishapeplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\plugincore\\idataprocessorplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\plugincore\\idataprocessorplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14BAEE9A-7B18-429B-B123-A26A0F6EF1EC}|ChecksumProcessorPlugin\\ChecksumProcessorPlugin.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\checksumprocessorplugin\\checksumprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14BAEE9A-7B18-429B-B123-A26A0F6EF1EC}|ChecksumProcessorPlugin\\ChecksumProcessorPlugin.csproj|solutionrelative:checksumprocessorplugin\\checksumprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|c:\\users\\asus\\source\\repos\\oop6\\oop6\\shapelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapedrawers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapedrawers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\settingsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\eventhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\eventhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\eventhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\eventhistoryform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\settingsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\settingsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\eventhistoryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\eventhistoryform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapes\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapes\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapes\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapes\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapes\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapes\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapes\\rectangleshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapes\\rectangleshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapes\\line.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapes\\line.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapes\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapes\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|C:\\Users\\Asus\\source\\repos\\OOP6\\oop6\\shapes\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98372160-A788-4D43-81F0-77366D344439}|OOP6\\OOP6.csproj|solutionrelative:oop6\\shapes\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ConfigurationManager.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Patterns\\ConfigurationManager.cs",
+              "RelativeDocumentMoniker": "OOP6\\Patterns\\ConfigurationManager.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Patterns\\ConfigurationManager.cs",
+              "RelativeToolTip": "OOP6\\Patterns\\ConfigurationManager.cs",
+              "ViewState": "AQIAAAwAAAAAAAAAAAAxwHkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T08:05:24.359Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EventHistoryForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\EventHistoryForm.Designer.cs",
+              "RelativeDocumentMoniker": "OOP6\\EventHistoryForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\EventHistoryForm.Designer.cs",
+              "RelativeToolTip": "OOP6\\EventHistoryForm.Designer.cs",
+              "ViewState": "AQIAALEAAAAAAAAAAAAAAAAAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T08:03:08.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EventNotifier.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Patterns\\EventNotifier.cs",
+              "RelativeDocumentMoniker": "OOP6\\Patterns\\EventNotifier.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Patterns\\EventNotifier.cs",
+              "RelativeToolTip": "OOP6\\Patterns\\EventNotifier.cs",
+              "ViewState": "AQIAAGEAAAAAAAAAAAAxwL8AAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T07:51:38.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ChecksumProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\ChecksumProcessorPlugin\\ChecksumProcessor.cs",
+              "RelativeDocumentMoniker": "ChecksumProcessorPlugin\\ChecksumProcessor.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\ChecksumProcessorPlugin\\ChecksumProcessor.cs",
+              "RelativeToolTip": "ChecksumProcessorPlugin\\ChecksumProcessor.cs",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAiwNIAAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T07:49:24.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ChecksumPluginAdapter.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Adapters\\ChecksumPluginAdapter.cs",
+              "RelativeDocumentMoniker": "OOP6\\Adapters\\ChecksumPluginAdapter.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Adapters\\ChecksumPluginAdapter.cs",
+              "RelativeToolTip": "OOP6\\Adapters\\ChecksumPluginAdapter.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAiwBkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:56:33.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "EventHistoryForm.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\EventHistoryForm.cs",
+              "RelativeDocumentMoniker": "OOP6\\EventHistoryForm.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\EventHistoryForm.cs",
+              "RelativeToolTip": "OOP6\\EventHistoryForm.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAgwD0AAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:52:36.42Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EventHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\EventHistoryForm.cs",
+              "RelativeDocumentMoniker": "OOP6\\EventHistoryForm.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\EventHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OOP6\\EventHistoryForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:52:32.146Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShapeList.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\ShapeList.cs",
+              "RelativeDocumentMoniker": "OOP6\\ShapeList.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\ShapeList.cs",
+              "RelativeToolTip": "OOP6\\ShapeList.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAmwDAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:51:06.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ShapeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\ShapeFactory.cs",
+              "RelativeDocumentMoniker": "OOP6\\ShapeFactory.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\ShapeFactory.cs",
+              "RelativeToolTip": "OOP6\\ShapeFactory.cs",
+              "ViewState": "AQIAABcAAAAAAAAAAAAgwDYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:50:29.344Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ShapeDrawers.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\ShapeDrawers.cs",
+              "RelativeDocumentMoniker": "OOP6\\ShapeDrawers.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\ShapeDrawers.cs",
+              "RelativeToolTip": "OOP6\\ShapeDrawers.cs",
+              "ViewState": "AQIAAEwAAAAAAAAAAAAgwGYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:50:12.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Triangle.cs",
+              "RelativeDocumentMoniker": "OOP6\\Shapes\\Triangle.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Triangle.cs",
+              "RelativeToolTip": "OOP6\\Shapes\\Triangle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:49:33.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Square.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Square.cs",
+              "RelativeDocumentMoniker": "OOP6\\Shapes\\Square.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Square.cs",
+              "RelativeToolTip": "OOP6\\Shapes\\Square.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:49:13.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Shape.cs",
+              "RelativeDocumentMoniker": "OOP6\\Shapes\\Shape.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Shape.cs",
+              "RelativeToolTip": "OOP6\\Shapes\\Shape.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:48:53.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "RectangleShape.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\RectangleShape.cs",
+              "RelativeDocumentMoniker": "OOP6\\Shapes\\RectangleShape.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\RectangleShape.cs",
+              "RelativeToolTip": "OOP6\\Shapes\\RectangleShape.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:48:37.561Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Line.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Line.cs",
+              "RelativeDocumentMoniker": "OOP6\\Shapes\\Line.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Line.cs",
+              "RelativeToolTip": "OOP6\\Shapes\\Line.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:48:16.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Ellipse.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Ellipse.cs",
+              "RelativeDocumentMoniker": "OOP6\\Shapes\\Ellipse.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Ellipse.cs",
+              "RelativeToolTip": "OOP6\\Shapes\\Ellipse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:48:00.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Circle.cs",
+              "RelativeDocumentMoniker": "OOP6\\Shapes\\Circle.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Shapes\\Circle.cs",
+              "RelativeToolTip": "OOP6\\Shapes\\Circle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAKAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:47:37.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PluginManager.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\PluginCore\\PluginManager.cs",
+              "RelativeDocumentMoniker": "OOP6\\PluginCore\\PluginManager.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\PluginCore\\PluginManager.cs",
+              "RelativeToolTip": "OOP6\\PluginCore\\PluginManager.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAADwv20AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:45:14.62Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IShapePlugin.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\PluginCore\\IShapePlugin.cs",
+              "RelativeDocumentMoniker": "OOP6\\PluginCore\\IShapePlugin.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\PluginCore\\IShapePlugin.cs",
+              "RelativeToolTip": "OOP6\\PluginCore\\IShapePlugin.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:45:03.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IDataProcessorPlugin.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\PluginCore\\IDataProcessorPlugin.cs",
+              "RelativeDocumentMoniker": "OOP6\\PluginCore\\IDataProcessorPlugin.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\PluginCore\\IDataProcessorPlugin.cs",
+              "RelativeToolTip": "OOP6\\PluginCore\\IDataProcessorPlugin.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAgwCEAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:44:50.365Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DataProcessorPluginManager.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\PluginCore\\DataProcessorPluginManager.cs",
+              "RelativeDocumentMoniker": "OOP6\\PluginCore\\DataProcessorPluginManager.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\PluginCore\\DataProcessorPluginManager.cs",
+              "RelativeToolTip": "OOP6\\PluginCore\\DataProcessorPluginManager.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAowE0AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:44:27.952Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "OOP6\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Form1.Designer.cs",
+              "RelativeToolTip": "OOP6\\Form1.Designer.cs",
+              "ViewState": "AQIAADsBAAAAAAAAAAAAAAsAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:42:27.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Form1.cs",
+              "RelativeDocumentMoniker": "OOP6\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Form1.cs",
+              "RelativeToolTip": "OOP6\\Form1.cs",
+              "ViewState": "AQIAACMAAAAAAAAAAAAnwDEAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:42:11.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SettingsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\SettingsForm.Designer.cs",
+              "RelativeDocumentMoniker": "OOP6\\SettingsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\SettingsForm.Designer.cs",
+              "RelativeToolTip": "OOP6\\SettingsForm.Designer.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAAAAAAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:41:39.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SettingsForm.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\SettingsForm.cs",
+              "RelativeDocumentMoniker": "OOP6\\SettingsForm.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\SettingsForm.cs",
+              "RelativeToolTip": "OOP6\\SettingsForm.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAA7wEkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:41:27.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SettingsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\SettingsForm.cs",
+              "RelativeDocumentMoniker": "OOP6\\SettingsForm.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\SettingsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OOP6\\SettingsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:41:16.66Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Form1.cs",
+              "RelativeDocumentMoniker": "OOP6\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP6\\OOP6\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OOP6\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:16:17.964Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

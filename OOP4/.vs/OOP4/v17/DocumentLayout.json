@@ -1,0 +1,335 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\source\\repos\\OOP4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|c:\\users\\asus\\source\\repos\\oop4\\oop4\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0A21F70-A42A-44C7-8D43-F0D52F6128F3}|PentagonPlugin\\PentagonPlugin.csproj|c:\\users\\asus\\source\\repos\\oop4\\pentagonplugin\\pentagonshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0A21F70-A42A-44C7-8D43-F0D52F6128F3}|PentagonPlugin\\PentagonPlugin.csproj|solutionrelative:pentagonplugin\\pentagonshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0A21F70-A42A-44C7-8D43-F0D52F6128F3}|PentagonPlugin\\PentagonPlugin.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\pentagonplugin\\pentagonplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0A21F70-A42A-44C7-8D43-F0D52F6128F3}|PentagonPlugin\\PentagonPlugin.csproj|solutionrelative:pentagonplugin\\pentagonplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0A21F70-A42A-44C7-8D43-F0D52F6128F3}|PentagonPlugin\\PentagonPlugin.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\pentagonplugin\\pentagondrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D0A21F70-A42A-44C7-8D43-F0D52F6128F3}|PentagonPlugin\\PentagonPlugin.csproj|solutionrelative:pentagonplugin\\pentagondrawer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapelist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapedrawers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapedrawers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapes\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapes\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapes\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapes\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapes\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapes\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapes\\rectangleshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapes\\rectangleshape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapes\\line.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapes\\line.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapes\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapes\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\shapes\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\shapes\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\plugincore\\pluginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\plugincore\\pluginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\plugincore\\ishapeplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\plugincore\\ishapeplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|C:\\Users\\Asus\\source\\repos\\OOP4\\oop4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29CD130F-9ECE-4BF2-8C71-7C382E806A01}|OOP4\\OOP4.csproj|solutionrelative:oop4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "OOP4\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Form1.Designer.cs",
+              "RelativeToolTip": "OOP4\\Form1.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T04:08:33.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Program.cs",
+              "RelativeDocumentMoniker": "OOP4\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Program.cs",
+              "RelativeToolTip": "OOP4\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T04:39:47.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PentagonPlugin.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\PentagonPlugin\\PentagonPlugin.cs",
+              "RelativeDocumentMoniker": "PentagonPlugin\\PentagonPlugin.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\PentagonPlugin\\PentagonPlugin.cs",
+              "RelativeToolTip": "PentagonPlugin\\PentagonPlugin.cs",
+              "ViewState": "AQIAADAAAAAAAAAAAAAuwE4AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:24:58.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PentagonDrawer.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\PentagonPlugin\\PentagonDrawer.cs",
+              "RelativeDocumentMoniker": "PentagonPlugin\\PentagonDrawer.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\PentagonPlugin\\PentagonDrawer.cs",
+              "RelativeToolTip": "PentagonPlugin\\PentagonDrawer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:24:01.779Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PentagonShape.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\PentagonPlugin\\PentagonShape.cs",
+              "RelativeDocumentMoniker": "PentagonPlugin\\PentagonShape.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\PentagonPlugin\\PentagonShape.cs",
+              "RelativeToolTip": "PentagonPlugin\\PentagonShape.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAcwBkAAABOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:23:34.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PluginManager.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\PluginCore\\PluginManager.cs",
+              "RelativeDocumentMoniker": "OOP4\\PluginCore\\PluginManager.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\PluginCore\\PluginManager.cs",
+              "RelativeToolTip": "OOP4\\PluginCore\\PluginManager.cs",
+              "ViewState": "AQIAAFUAAAAAAAAAAAAcwHEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:18:09.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IShapePlugin.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\PluginCore\\IShapePlugin.cs",
+              "RelativeDocumentMoniker": "OOP4\\PluginCore\\IShapePlugin.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\PluginCore\\IShapePlugin.cs",
+              "RelativeToolTip": "OOP4\\PluginCore\\IShapePlugin.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAkwBwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:17:41.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ShapeList.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\ShapeList.cs",
+              "RelativeDocumentMoniker": "OOP4\\ShapeList.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\ShapeList.cs",
+              "RelativeToolTip": "OOP4\\ShapeList.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAywCYAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:17:00.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ShapeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\ShapeFactory.cs",
+              "RelativeDocumentMoniker": "OOP4\\ShapeFactory.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\ShapeFactory.cs",
+              "RelativeToolTip": "OOP4\\ShapeFactory.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAAcwDgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:16:43.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShapeDrawers.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\ShapeDrawers.cs",
+              "RelativeDocumentMoniker": "OOP4\\ShapeDrawers.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\ShapeDrawers.cs",
+              "RelativeToolTip": "OOP4\\ShapeDrawers.cs",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAcwG0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:16:19.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Form1.cs",
+              "RelativeDocumentMoniker": "OOP4\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Form1.cs",
+              "RelativeToolTip": "OOP4\\Form1.cs",
+              "ViewState": "AQIAAA0BAAAAAAAAAADwvy8BAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:15:09.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Triangle.cs",
+              "RelativeDocumentMoniker": "OOP4\\Shapes\\Triangle.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Triangle.cs",
+              "RelativeToolTip": "OOP4\\Shapes\\Triangle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAIwBsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:14:12.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Square.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Square.cs",
+              "RelativeDocumentMoniker": "OOP4\\Shapes\\Square.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Square.cs",
+              "RelativeToolTip": "OOP4\\Shapes\\Square.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:13:44.272Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Shape.cs",
+              "RelativeDocumentMoniker": "OOP4\\Shapes\\Shape.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Shape.cs",
+              "RelativeToolTip": "OOP4\\Shapes\\Shape.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAAkwC0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:13:31.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "RectangleShape.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\RectangleShape.cs",
+              "RelativeDocumentMoniker": "OOP4\\Shapes\\RectangleShape.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\RectangleShape.cs",
+              "RelativeToolTip": "OOP4\\Shapes\\RectangleShape.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:13:10.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Line.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Line.cs",
+              "RelativeDocumentMoniker": "OOP4\\Shapes\\Line.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Line.cs",
+              "RelativeToolTip": "OOP4\\Shapes\\Line.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAAkwBoAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:12:41.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Ellipse.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Ellipse.cs",
+              "RelativeDocumentMoniker": "OOP4\\Shapes\\Ellipse.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Ellipse.cs",
+              "RelativeToolTip": "OOP4\\Shapes\\Ellipse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:12:26.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Circle.cs",
+              "RelativeDocumentMoniker": "OOP4\\Shapes\\Circle.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Shapes\\Circle.cs",
+              "RelativeToolTip": "OOP4\\Shapes\\Circle.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:12:08.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Form1.cs",
+              "RelativeDocumentMoniker": "OOP4\\Form1.cs",
+              "ToolTip": "C:\\Users\\Asus\\source\\repos\\OOP4\\OOP4\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "OOP4\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T20:11:24.651Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

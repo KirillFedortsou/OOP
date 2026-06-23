@@ -1,0 +1,10 @@
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\obj\Debug\PentagonPlugin.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\obj\Debug\PentagonPlugin.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\bin\Debug\PentagonPlugin.dll
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\bin\Debug\PentagonPlugin.pdb
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\bin\Debug\OOP4.exe
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\bin\Debug\OOP4.pdb
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\bin\Debug\OOP4.exe.config
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\obj\Debug\Pentagon.8555894A.Up2Date
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\obj\Debug\PentagonPlugin.dll
+C:\Users\Asus\source\repos\OOP4\PentagonPlugin\obj\Debug\PentagonPlugin.pdb

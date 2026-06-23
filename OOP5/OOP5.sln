@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP5", "OOP5\OOP5.csproj", "{9E34C373-7EB9-422E-9FC5-87EE2805479B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PentagonPlugin", "PentagonPlugin\PentagonPlugin.csproj", "{75D4376A-059A-4717-A8C8-43F2A0555FA5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XmlProcessorPlugin", "XmlProcessorPlugin\XmlProcessorPlugin.csproj", "{F4684AEC-62D2-4441-9489-38027538B1DD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JsonProcessorPlugin", "JsonProcessorPlugin\JsonProcessorPlugin.csproj", "{EBEE8FD0-11C9-4AB0-AC9C-0DA363B3C064}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "XmlJsonTransformerPlugin", "XmlJsonTransformerPlugin\XmlJsonTransformerPlugin.csproj", "{E183EE79-092B-4CD6-A763-7462A6A4CBF0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9E34C373-7EB9-422E-9FC5-87EE2805479B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E34C373-7EB9-422E-9FC5-87EE2805479B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E34C373-7EB9-422E-9FC5-87EE2805479B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E34C373-7EB9-422E-9FC5-87EE2805479B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{75D4376A-059A-4717-A8C8-43F2A0555FA5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{75D4376A-059A-4717-A8C8-43F2A0555FA5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{75D4376A-059A-4717-A8C8-43F2A0555FA5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{75D4376A-059A-4717-A8C8-43F2A0555FA5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F4684AEC-62D2-4441-9489-38027538B1DD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4684AEC-62D2-4441-9489-38027538B1DD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4684AEC-62D2-4441-9489-38027538B1DD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4684AEC-62D2-4441-9489-38027538B1DD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EBEE8FD0-11C9-4AB0-AC9C-0DA363B3C064}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EBEE8FD0-11C9-4AB0-AC9C-0DA363B3C064}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EBEE8FD0-11C9-4AB0-AC9C-0DA363B3C064}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EBEE8FD0-11C9-4AB0-AC9C-0DA363B3C064}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E183EE79-092B-4CD6-A763-7462A6A4CBF0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E183EE79-092B-4CD6-A763-7462A6A4CBF0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E183EE79-092B-4CD6-A763-7462A6A4CBF0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E183EE79-092B-4CD6-A763-7462A6A4CBF0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {76866D1F-E662-44F2-BC86-873B60AC8792}
+	EndGlobalSection
+EndGlobal

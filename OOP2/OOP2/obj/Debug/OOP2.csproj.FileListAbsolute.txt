@@ -1,0 +1,9 @@
+C:\Users\Asus\source\repos\OOP2\OOP2\bin\Debug\OOP2.exe.config
+C:\Users\Asus\source\repos\OOP2\OOP2\bin\Debug\OOP2.exe
+C:\Users\Asus\source\repos\OOP2\OOP2\bin\Debug\OOP2.pdb
+C:\Users\Asus\source\repos\OOP2\OOP2\obj\Debug\OOP2.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\OOP2\OOP2\obj\Debug\OOP2.Properties.Resources.resources
+C:\Users\Asus\source\repos\OOP2\OOP2\obj\Debug\OOP2.csproj.GenerateResource.cache
+C:\Users\Asus\source\repos\OOP2\OOP2\obj\Debug\OOP2.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\OOP2\OOP2\obj\Debug\OOP2.exe
+C:\Users\Asus\source\repos\OOP2\OOP2\obj\Debug\OOP2.pdb

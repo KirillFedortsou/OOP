@@ -1,0 +1,11 @@
+C:\Users\Asus\source\repos\OOP3\OOP3\obj\Debug\OOP3.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\OOP3\OOP3\obj\Debug\OOP3.Properties.Resources.resources
+C:\Users\Asus\source\repos\OOP3\OOP3\obj\Debug\OOP3.csproj.GenerateResource.cache
+C:\Users\Asus\source\repos\OOP3\OOP3\obj\Debug\OOP3.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\OOP3\OOP3\bin\Debug\OOP3.exe.config
+C:\Users\Asus\source\repos\OOP3\OOP3\bin\Debug\OOP3.exe
+C:\Users\Asus\source\repos\OOP3\OOP3\bin\Debug\OOP3.pdb
+C:\Users\Asus\source\repos\OOP3\OOP3\obj\Debug\OOP3.exe
+C:\Users\Asus\source\repos\OOP3\OOP3\obj\Debug\OOP3.pdb
+C:\Users\Asus\source\repos\OOP3\OOP3\obj\Debug\OOP3.AddEditShapeForm.resources
+C:\Users\Asus\source\repos\OOP3\OOP3\obj\Debug\OOP3.Form1.resources

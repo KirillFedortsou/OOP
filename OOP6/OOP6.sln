@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OOP6", "OOP6\OOP6.csproj", "{98372160-A788-4D43-81F0-77366D344439}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChecksumProcessorPlugin", "ChecksumProcessorPlugin\ChecksumProcessorPlugin.csproj", "{14BAEE9A-7B18-429B-B123-A26A0F6EF1EC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{98372160-A788-4D43-81F0-77366D344439}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{98372160-A788-4D43-81F0-77366D344439}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{98372160-A788-4D43-81F0-77366D344439}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{98372160-A788-4D43-81F0-77366D344439}.Release|Any CPU.Build.0 = Release|Any CPU
+		{14BAEE9A-7B18-429B-B123-A26A0F6EF1EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{14BAEE9A-7B18-429B-B123-A26A0F6EF1EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{14BAEE9A-7B18-429B-B123-A26A0F6EF1EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{14BAEE9A-7B18-429B-B123-A26A0F6EF1EC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {424B1841-5C1E-4DE0-8A3A-6FE61E9017F2}
+	EndGlobalSection
+EndGlobal

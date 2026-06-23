@@ -1,0 +1,10 @@
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\bin\Debug\XmlProcessorPlugin.dll
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\bin\Debug\XmlProcessorPlugin.pdb
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\bin\Debug\OOP5.exe
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\bin\Debug\OOP5.pdb
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\bin\Debug\OOP5.exe.config
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\obj\Debug\XmlProcessorPlugin.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\obj\Debug\XmlProcessorPlugin.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\obj\Debug\XmlProce.38CAAC40.Up2Date
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\obj\Debug\XmlProcessorPlugin.dll
+C:\Users\Asus\source\repos\OOP5\XmlProcessorPlugin\obj\Debug\XmlProcessorPlugin.pdb
